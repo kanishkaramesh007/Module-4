@@ -1,30 +1,26 @@
-# Classes and Objects in Python: Calculate the Area of a Circle
+## Dictionary Operations in Python: Merging Two Dictionaries
 
 ## 🎯 Aim
-To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
+To write a Python program that merges **two dictionaries** and combines their key-value pairs.
 
 ## 🧠 Algorithm
-1. **Get user input**: Take the radius of the circle as input from the user.
-2. **Define the class**: Create a class named `cse`.
-3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
-   Area = pi *r^2 
-4. **Execute the program**: Create an object of the class and call the method with the radius value.
+1. Define two dictionaries `dict1` and `dict2` with some key-value pairs.
+2. Define a function `merge()` that merges the two dictionaries using the `**` unpacking operator.
+   - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
+3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
-
 ```
-import math
-class pen:
-    def stationary(self,r):
-        return math.pi*r*r
-r=int(input())
-h=pen()
-print("Area of circle:",round(h.stationary(r),2))
+keys = input()
+values = input()
+keys_list = eval(keys)
+values_list = eval(values)
+result = dict(zip(keys_list, values_list))
+print(result)
 ```
-
 
 ## Output
-<img width="713" height="223" alt="447234166-84e29a69-13e8-401b-8d27-358159c8b247" src="https://github.com/user-attachments/assets/54d4bf08-b1cf-4324-a86b-4501eb01ab3b" />
+<img width="1200" height="341" alt="447234400-200b8898-ca1e-4101-a571-650bd5daf6fd" src="https://github.com/user-attachments/assets/44e13d3d-f033-4426-96a2-a93b63d3baf6" />
 
 ## Result
-Thus Python program that calculates the area of a circle is executed successfully.
+Thus the python program to convert the input into dictionary is executed successfully.

@@ -1,26 +1,47 @@
-## Dictionary Operations in Python: Merging Two Dictionaries
+# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
+
+This Python program demonstrates how to sort a dictionary:
+- Alphabetically by keys
+- Alphabetically by values
+
+---
 
 ## 🎯 Aim
-To write a Python program that merges **two dictionaries** and combines their key-value pairs.
+
+To write a Python program that sorts a dictionary's:
+- Keys in alphabetical order
+- Values in alphabetical order
+
+---
 
 ## 🧠 Algorithm
-1. Define two dictionaries `dict1` and `dict2` with some key-value pairs.
-2. Define a function `merge()` that merges the two dictionaries using the `**` unpacking operator.
-   - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
-3. Call the `merge()` function and print the merged dictionary.
 
-## 🧾 Program
+1. **Start the program.**
+2. **Define** a dictionary with key-value pairs.
+3. **Sort by Keys**:
+   - Use `sorted(dictionary.items())`
+   - Convert the result to a dictionary using `dict()`
+4. **Sort by Values**:
+   - Use `sorted(dictionary.items(), key=lambda item: item[1])`
+   - Convert the result to a dictionary using `dict()`
+5. **Display** the original and sorted dictionaries.
+6. **End the program.**
+
+---
+
+## 🧪Program
 ```
-keys = input()
-values = input()
-keys_list = eval(keys)
-values_list = eval(values)
-result = dict(zip(keys_list, values_list))
-print(result)
+def sort_dict_by_values(d):
+    return sorted(d.items(), key=lambda item: item[1])
+my_dict = {3: 323,2: 56,4: 24, 6: 18,5: 12, 1: 2}
+sorted_items = sort_dict_by_values(my_dict)
+print("Keys and Values sorted in alphabetical order by the value")
+print(sorted_items)
+
 ```
 
-## Output
-<img width="1200" height="341" alt="447234400-200b8898-ca1e-4101-a571-650bd5daf6fd" src="https://github.com/user-attachments/assets/44e13d3d-f033-4426-96a2-a93b63d3baf6" />
+## Sample Output
+<img width="1176" height="299" alt="447235140-e432bc44-1ec9-439d-8c4a-0801d6b29c30" src="https://github.com/user-attachments/assets/e4d4ea97-15f5-4a95-85cf-47d5ca42bfba" />
 
 ## Result
-Thus the python program to convert the input into dictionary is executed successfully.
+Thus the Python program to sort a dictionary is executed successfully.

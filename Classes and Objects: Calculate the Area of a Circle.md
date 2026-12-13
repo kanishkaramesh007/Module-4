@@ -1,47 +1,30 @@
-# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
-
-This Python program demonstrates how to sort a dictionary:
-- Alphabetically by keys
-- Alphabetically by values
-
----
+# Classes and Objects in Python: Calculate the Area of a Circle
 
 ## 🎯 Aim
-
-To write a Python program that sorts a dictionary's:
-- Keys in alphabetical order
-- Values in alphabetical order
-
----
+To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
 
 ## 🧠 Algorithm
+1. **Get user input**: Take the radius of the circle as input from the user.
+2. **Define the class**: Create a class named `cse`.
+3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
+   Area = pi *r^2 
+4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
-1. **Start the program.**
-2. **Define** a dictionary with key-value pairs.
-3. **Sort by Keys**:
-   - Use `sorted(dictionary.items())`
-   - Convert the result to a dictionary using `dict()`
-4. **Sort by Values**:
-   - Use `sorted(dictionary.items(), key=lambda item: item[1])`
-   - Convert the result to a dictionary using `dict()`
-5. **Display** the original and sorted dictionaries.
-6. **End the program.**
-
----
-
-## 🧪Program
-```
-def sort_dict_by_values(d):
-    return sorted(d.items(), key=lambda item: item[1])
-my_dict = {3: 323,2: 56,4: 24, 6: 18,5: 12, 1: 2}
-sorted_items = sort_dict_by_values(my_dict)
-print("Keys and Values sorted in alphabetical order by the value")
-print(sorted_items)
+## 🧾 Program
 
 ```
+import math
+class pen:
+    def stationary(self,r):
+        return math.pi*r*r
+r=int(input())
+h=pen()
+print("Area of circle:",round(h.stationary(r),2))
+```
 
-## Sample Output
-<img width="1176" height="299" alt="447235140-e432bc44-1ec9-439d-8c4a-0801d6b29c30" src="https://github.com/user-attachments/assets/e4d4ea97-15f5-4a95-85cf-47d5ca42bfba" />
+
+## Output
+<img width="713" height="223" alt="447234166-84e29a69-13e8-401b-8d27-358159c8b247" src="https://github.com/user-attachments/assets/54d4bf08-b1cf-4324-a86b-4501eb01ab3b" />
 
 ## Result
-Thus the Python program to sort a dictionary is executed successfully.
+Thus Python program that calculates the area of a circle is executed successfully.
